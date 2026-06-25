@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>webprog evolutions</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main>
+    <h1>webprog evolutions</h1>
+    <div id="game-info">
+      <div id="player-info">player: <input type="text" id="player-name" placeholder="enter name" maxlength="12"></div>
+      <div>time: <span id="timer">00:00</span></div>
+      <div>score: <span id="score">0</span></div>
+    </div>
+    <div id="controls">
+      <label for="board-size">board size:</label>
+      <select id="board-size">
+        <option value="4">4x4</option>
+        <option value="6">6x6</option>
+        <option value="8">8x8</option>
+      </select>
+      <button id="start-btn">Start</button>
+      <button id="draw-btn">DRAW</button>
+    </div>
+    <div id="game-board"></div>
+    <div id="tooltip" class="hidden"></div>
+    <div id="game-over-modal" class="hidden">
+      <div class="modal-content">
+        <h2>game over!</h2>
+        <p>final score: <span id="final-score">0</span></p>
+        <button id="close-modal">Close</button>
+      </div>
+    </div>
+  </main>
+  <script src="index.js" type="module" defer></script>
+</body>
+</html>

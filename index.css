@@ -1,0 +1,136 @@
+index.css
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #025a5a;
+  color: #CCCCCC;
+  font-family: 'Press Start 2P', cursive;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#login-container {
+  text-align: center;
+}
+
+.login-border {
+  border: 2px solid #00FFFF;
+  border-radius: 25px;
+  padding: 2rem;
+  margin: 2rem;
+}
+
+#title {
+  font-size: 40px;
+  margin: 2rem 0;
+  text-shadow: 0 0 10px #00FFFF;
+}
+
+.input-group {
+  margin: 1.5rem 0;
+}
+
+.styled-input, .styled-select {
+  width: 234px;
+  height: 36px;
+  background: transparent;
+  border: 2px solid #00FFFF;
+  border-radius: 10px;
+  color: #CCCCCC;
+  font-family: 'Press Start 2P';
+  padding: 0 1rem;
+  margin: 0.5rem 0;
+}
+
+.styled-button {
+  width: 170px;
+  height: 47px;
+  background: transparent;
+  border: 2px solid #00FFFF;
+  border-radius: 10px;
+  color: #CCCCCC;
+  font-family: 'Press Start 2P';
+  cursor: pointer;
+  transition: all 0.3s;
+  margin: 1rem;
+}
+
+.styled-button:hover {
+  background: #00FFFF22;
+  text-shadow: 0 0 10px #00FFFF;
+}
+
+#game-interface {
+  width: 1366px;
+  height: 768px;
+  padding: 20px;
+  position: relative;
+}
+
+#game-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+#game-board {
+  display: grid;
+  gap: 10px;
+  margin: 2rem 0;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  background: #4d0137;
+  border: 2px solid #00FFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cell img {
+  width: 40px;
+  height: 40px;
+}
+
+#tooltip {
+  position: fixed;
+  pointer-events: none; 
+  background: #1a1a1a;
+  border: 2px solid #00FFFF;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 300px;
+}
+
+#player-info {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+#player-name {
+  background: transparent;
+  border: 1px solid #ccc;
+  color: #fff;
+  padding: 4px 8px;
+  font-family: inherit;
+  width: 120px;
+  margin-left: 5px;
+}
+
+#player-name::placeholder {
+  color: #888;
+}
+
+.hidden {
+  display: none;
+}
